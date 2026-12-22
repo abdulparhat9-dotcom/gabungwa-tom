@@ -1,0 +1,74 @@
+{
+    "buttons": [
+        {
+            "id": "2311cf99-54ec-46a1-9d14-25116f3d39c6",
+            "centerX": 0.851,
+            "centerY": 0.7,
+            "width": 0.052,
+            "height": 0.11999999,
+            "color": -12303292,
+            "alpha": 180,
+            "keyCode": 66,
+            "label": "ENTER",
+            "shape": "CIRCLE",
+            "cornerRadius": 0.037,
+            "isUndeletable": false,
+            "isUnmovable": false
+        },
+        {
+            "id": "d5614d16-174d-4e61-ae9e-9ec34b26116f",
+            "centerX": 0.927,
+            "centerY": 0.7,
+            "width": 0.052,
+            "height": 0.11999999,
+            "color": -12303292,
+            "alpha": 180,
+            "keyCode": 111,
+            "label": "ESCAPE",
+            "shape": "CIRCLE",
+            "cornerRadius": 0.037,
+            "isUndeletable": false,
+            "isUnmovable": false
+        },
+        {
+            "id": "48cc7cf5-3626-4580-bd2a-8903f89d7d84",
+            "centerX": 0.851,
+            "centerY": 0.863,
+            "width": 0.052,
+            "height": 0.11999999,
+            "color": -12303292,
+            "alpha": 180,
+            "keyCode": 54,
+            "label": "Z",
+            "shape": "CIRCLE",
+            "cornerRadius": 0.037,
+            "isUndeletable": false,
+            "isUnmovable": false
+        },
+        {
+            "id": "6f0dc50a-214e-4289-abce-50ea176cc896",
+            "centerX": 0.927,
+            "centerY": 0.863,
+            "width": 0.052,
+            "height": 0.11999999,
+            "color": -12303292,
+            "alpha": 180,
+            "keyCode": 30,
+            "label": "B",
+            "shape": "CIRCLE",
+            "cornerRadius": 0.037,
+            "isUndeletable": false,
+            "isUnmovable": false
+        }
+    ],
+    "joystick": {
+        "centerX": 0.1,
+        "centerY": 0.792,
+        "outerCircleRadius": 0.172,
+        "knobRadius": 0.05,
+        "alpha": 180,
+        "color": -12303292,
+        "dPadMode": true
+    },
+    "orientation": 6
+}

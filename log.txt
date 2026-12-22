@@ -1,0 +1,23 @@
+2026/12/22 12:09:52 --> JoiPlay--> 6 paths are cached.
+2026/12/22 12:09:52 --> JoiPlay--> Executable File URI = http://127.0.0.1:4263/index.html
+2026/12/22 12:09:53 --> JoiPlay--> Injected NWJSAPI from  line 41136
+2026/12/22 12:09:53 --> JoiPlay--> Injected globals.js from  line 83
+2026/12/22 12:09:53 --> JoiPlay--> File not found : /storage/emulated/0/Download/New Folder/gabungwa/public/api/me
+2026/12/22 12:09:53 --> JoiPlay--> File not found : /storage/emulated/0/Download/New Folder/gabungwa/public/favicon.ico
+2026/12/22 12:10:18 --> JoiPlay--> File not found : /storage/emulated/0/Download/New Folder/gabungwa/public/api/register
+2026/12/22 12:10:39 --> JoiPlay--> File not found : /storage/emulated/0/Download/New Folder/gabungwa/public/api/register
+2026/12/22 12:10:41 --> JoiPlay--> File not found : /storage/emulated/0/Download/New Folder/gabungwa/public/api/register
+2026/12/22 12:10:42 --> JoiPlay--> File not found : /storage/emulated/0/Download/New Folder/gabungwa/public/api/register
+2026/12/22 12:10:42 --> JoiPlay--> File not found : /storage/emulated/0/Download/New Folder/gabungwa/public/api/register
+2026/12/22 12:10:42 --> JoiPlay--> File not found : /storage/emulated/0/Download/New Folder/gabungwa/public/api/register
+2026/12/22 12:10:42 --> JoiPlay--> File not found : /storage/emulated/0/Download/New Folder/gabungwa/public/api/register
+2026/12/22 12:10:45 --> JoiPlay--> File not found : /storage/emulated/0/Download/New Folder/gabungwa/public/api/login
+2026/12/22 12:10:46 --> JoiPlay--> File not found : /storage/emulated/0/Download/New Folder/gabungwa/public/api/login
+2026/12/22 12:10:46 --> JoiPlay--> File not found : /storage/emulated/0/Download/New Folder/gabungwa/public/api/login
+2026/12/22 12:10:46 --> JoiPlay--> File not found : /storage/emulated/0/Download/New Folder/gabungwa/public/api/login
+2026/12/22 12:10:46 --> JoiPlay--> File not found : /storage/emulated/0/Download/New Folder/gabungwa/public/api/login
+2026/12/22 12:10:47 --> JoiPlay--> File not found : /storage/emulated/0/Download/New Folder/gabungwa/public/api/login
+2026/12/22 12:10:47 --> JoiPlay--> File not found : /storage/emulated/0/Download/New Folder/gabungwa/public/api/login
+2026/12/22 12:10:47 --> JoiPlay--> File not found : /storage/emulated/0/Download/New Folder/gabungwa/public/api/login
+2026/12/22 12:10:47 --> JoiPlay--> File not found : /storage/emulated/0/Download/New Folder/gabungwa/public/api/login
+2026/12/22 12:10:47 --> JoiPlay--> File not found : /storage/emulated/0/Download/New Folder/gabungwa/public/api/login

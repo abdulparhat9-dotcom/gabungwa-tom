@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111827"><title>GabungWa — Dashboard</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<div id="auth" class="auth-wrap">
+  <div class="auth-brand"><div class="logo">GW</div><h1>GabungWa</h1><p>Kelola akun dan dashboard kamu</p></div>
+  <section class="panel auth-panel">
+    <div class="tabs"><button class="tab active" data-auth="login">Masuk</button><button class="tab" data-auth="register">Daftar</button></div>
+    <form id="authForm">
+      <label>Username<input name="username" autocomplete="username" minlength="3" maxlength="24" required placeholder="Masukkan username"></label>
+      <label>Kata sandi<input name="password" type="password" autocomplete="current-password" minlength="8" required placeholder="Minimal 8 karakter"></label>
+      <label id="refWrap" class="hidden">Kode referral (opsional)<input name="referral" placeholder="Contoh: GW123ABC"></label>
+      <button class="primary wide" id="authSubmit">Masuk</button><p class="muted small">Jangan gunakan password yang sama dengan akun penting lainnya.</p>
+    </form><p id="authError" class="error"></p>
+  </section>
+</div>
+<div id="app" class="hidden">
+<header class="topbar"><div class="brandline"><div class="mini-logo">GW</div><b>GabungWa</b><span class="online-dot"></span></div><div class="userline"><span id="headUser"></span><button class="logout" id="logout">Keluar</button></div></header>
+<div class="shell"><aside class="sidebar"><div class="side-title">MENU UTAMA</div>
+<button class="nav active" data-page="dashboard">▦ <span>Dashboard</span></button>
+<button class="nav" data-page="whatsapp">▣ <span>WhatsApp</span></button>
+<button class="nav" data-page="referral">♟ <span>Referral</span></button>
+<button class="nav" data-page="withdraw">＄ <span>Withdraw</span></button>
+<button class="nav" data-page="profile">◉ <span>Profil</span></button>
+<button class="nav hidden" id="adminNav" data-page="admin">⚙ <span>Admin</span></button>
+<div class="side-note">GabungWa<br><small>Dashboard aman & sederhana</small></div></aside>
+<main class="main"><div id="page"></div><footer>© 2026 GabungWa · Gunakan layanan secara bertanggung jawab.</footer></main></div>
+<nav class="mobile-nav"><button class="nav active" data-page="dashboard">▦<small>Dashboard</small></button><button class="nav" data-page="whatsapp">▣<small>WhatsApp</small></button><button class="nav" data-page="referral">♟<small>Referral</small></button><button class="nav" data-page="withdraw">＄<small>Withdraw</small></button><button class="nav" data-page="profile">◉<small>Profil</small></button></nav>
+</div>
+<div id="toast" class="toast"></div>
+<script src="/app.js"></script></body></html>
